@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+    .date-section{
+        font-family: sans-serif;
+        padding: 2rem;
+        max-width: 400px;
+        margin: auto;
+        gap:1rem;
+    }
+    .date-section label{
+        font-weight: 600;
+
+    }
+
+    .custom-date{
+        background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  color: #333;
+  transition: border 0.3s ease;
+  position: relative;
+    }
+
+
+    .custom-date:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+
+.custom-date::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  cursor: pointer;
+  position: absolute;
+  right: 10px;
+}
+
+.date-section {
+  position: relative;
+}
+
+ </style>
+</head>
+<body>
+    <section class="date-section">
+        <label for="date"> Choose a Date</label>
+        <input type=" date" id="date" name="date" class="custom-date">
+    </section>
+
+    <script>
+  const dateInput = document.getElementById("date");
+
+  // Set today's date as default
+  const today = new Date().toISOString().split("T")[0];
+  dateInput.value = today;
+
+  // Optional: Restrict date range
+  dateInput.min = today; // can't select a past date
+  dateInput.max = "2025-12-31";
+
+  // Optional: Show selected date in alert
+  dateInput.addEventListener("change", () => {
+    alert("You selected: " + dateInput.value);
+  });
+</script>
+
+</body>
+</html>
