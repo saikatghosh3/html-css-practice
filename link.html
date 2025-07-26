@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link style</title>
+
+    <style>
+
+        /* we can style a link in 4 ways  */
+        /* a: link {}
+        a: visited{}
+        a: hover{}
+        a: active */
+
+        /* a{  
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: inline-block;
+            background-color: teal;
+            border-radius: 15px;
+            transition: all  0.3s ease;
+        }
+    
+      a:hover{
+          background-color: rgb(12, 98, 98);
+      } */
+
+
+       /* we have to face a problem if we use linearGradient and transition in normal and hover state  */
+        a{  
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: inline-block;
+            background-image: linear-gradient(to right,  yellow , green);
+            border-radius: 15px;
+            border: 1px solid black;
+           
+        }
+    
+      a:hover{
+         
+            background-image: linear-gradient(to left,  yellow , green);
+      }
+    </style>
+</head>
+<body>
+    <a href="https://google.com" target="_blank">Go to google</a>
+</body>
+</html>

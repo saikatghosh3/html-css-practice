@@ -13,11 +13,31 @@
         <input type="radio" name="fav_lang" id="css"/>
         <label for="html">CSS</label>
         <br>
-        
+
         <input type="radio" name="fav_lang" id="javascript"/>
         <label for="javacript">Javascript</label>
     </section>
 
    <!-- due to setting the  fav_lang  we can select the one. otherwise it every options could be selected. -->
+    <!-- if we use selceted attribute then it will also show selcted one option  -->
+
+<div class="practice">
+  <label for="fav_lang"> Favourite Language </label>
+  <select name="fav_lang" id="fav_lang">
+    <option value=" "  selected disabled> --select--one</option>
+    <option value="html">html</option>
+    <option value="css">css</option>
+    <option value="javascript">javascript</option>
+    <option value="react.js">react.js</option>
+  </select>
+
+</div>
+
+
+
+ </select>
+
+
+
 </body>
 </html>
