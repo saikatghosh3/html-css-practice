@@ -54,3 +54,36 @@ console.log(`outside i ${i}`);
 // outside i 101
 
 // why because loop will check  1 time extra. and it will print  
+
+
+for (let i = 0 ; i<=20; i++){
+    if(i%2 === 0){
+        console.log("even")
+    }else console.log("odd");
+}
+
+
+// ************** while loop *******************
+
+let i = 1; 
+while (i<10){
+    console.log(i);
+    i++
+    
+}
+
+// another
+
+let age = Number(prompt("Enter your age."));
+while (age< 18){
+    age = Number(prompt("You are too young! grow up fast"))
+}
+if(age >= 18){
+    alert("Welcome to our site");
+}
+
+
+
+// when we'll sure about our limit we will go for for loop 
+// when there will be uncertinity we'll use while loop for example 
+// on the above program we are not sure how much time user'll enter their age
